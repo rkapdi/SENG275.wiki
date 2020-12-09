@@ -1,7 +1,7 @@
 ## PROS
 
 ### 100 % coverage is achievable but unusual.
- -the effort per percentage point of coverage, typically increases dramatically towards the end of a project.”
+ - the effort per percentage point of coverage, typically increases dramatically towards the end of a project.”
 
 ### 100% coverage is sometimes necessary
  - Complete coverage is necessary because if not done, some part of the code which is difficult to reach, complex or difficult to understand will remain untested.
